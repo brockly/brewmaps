@@ -74,6 +74,11 @@ export const typography = {
     fontWeight: '400',
     lineHeight: 18,
   },
+  caption: {
+    fontSize: 10,
+    fontWeight: '500',
+    lineHeight: 13,
+  },
 } as const;
 
 export const touchTargets = {
